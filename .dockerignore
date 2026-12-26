@@ -1,0 +1,9 @@
+target/
+data/
+uploads/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.git/
